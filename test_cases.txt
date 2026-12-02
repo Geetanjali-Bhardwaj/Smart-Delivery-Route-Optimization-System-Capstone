@@ -1,0 +1,41 @@
+SMART DELIVERY ROUTE OPTIMIZATION SYSTEM - TEST CASES
+
+Test 1: Same start and destination
+Input: Warehouse to Warehouse
+Expected: Route contains only Warehouse; distance is 0 km.
+Purpose: Boundary case.
+
+Test 2: Valid connected route
+Input: Warehouse to Hospital
+Expected: A valid route and a positive distance are displayed.
+Purpose: Normal operation.
+
+Test 3: Invalid location
+Input: Unknown to Hospital
+Expected: Invalid location message.
+Purpose: Input validation.
+
+Test 4: Disconnected locations
+Test graph: A-B is connected; C is separate.
+Expected: No route is returned from A to C.
+Purpose: Disconnected graph validation.
+
+Test 5: Known shortest distance
+Input: Warehouse to Market
+Expected: Warehouse -> City Center -> Market; 7 km.
+Purpose: Shortest-path correctness.
+
+Test 6: Invalid menu choice
+Input: 9
+Expected: Invalid choice message; menu appears again.
+Purpose: Menu input validation.
+
+Test 7: Delivery scheduling
+Input: Select menu option 4.
+Expected: Deliveries are printed in priority order; equal priorities are resolved by nearer distance.
+Purpose: Greedy scheduling validation.
+
+Test 8: Performance test
+Input: Select menu option 5.
+Expected: Execution times are printed for graph sizes 10, 25, 50 and 100.
+Purpose: Basic scalability observation.

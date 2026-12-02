@@ -1,0 +1,34 @@
+SMART DELIVERY ROUTE OPTIMIZATION SYSTEM
+Sample output trace. Performance times vary by computer.
+
+Shortest route example:
+Enter starting location: Warehouse
+Enter destination: Market
+
+OPTIMIZED ROUTE
+Warehouse -> City Center -> Market
+Total distance: 7 km
+
+Test case option:
+Test 1 - Same start and destination: PASSED
+Test 2 - Valid connected route: PASSED
+Test 3 - Invalid location: PASSED
+Test 4 - Disconnected locations: PASSED
+Test 5 - Shortest distance check: PASSED
+
+Greedy delivery schedule example:
+Delivery 1 to Hospital | Priority: 5 | Route: Warehouse -> Railway Station -> Hospital | Distance: 11 km
+Delivery 3 to Market | Priority: 4 | Route: Hospital -> Market | Distance: 5 km
+Delivery 2 to University | Priority: 3 | Route: Market -> University | Distance: 4 km
+Delivery 4 to Railway Station | Priority: 2 | Route: University -> Market -> Railway Station | Distance: 10 km
+
+Delivery order:
+Hospital (Priority 5)
+Market (Priority 4)
+University (Priority 3)
+Railway Station (Priority 2)
+Total scheduled travel distance: 30 km
+
+Performance test:
+Graph sizes tested: 10, 25, 50 and 100 vertices.
+The program measures elapsed time in milliseconds on the computer where it is run.
